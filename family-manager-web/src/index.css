@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=Caveat:wght@400;600&display=swap');
+
+:root {
+  --cream: #FBF7F0;
+  --cream-dark: #F2EAD8;
+  --parchment: #E8DCC8;
+  --forest: #1C2B1C;
+  --forest-mid: #2A3F2A;
+  --forest-light: #3D5C3D;
+  --forest-accent: #4E7A4E;
+  --terracotta: #C4622D;
+  --terracotta-light: #D97540;
+  --terracotta-dim: rgba(196, 98, 45, 0.15);
+  --amber: #E8A53A;
+  --amber-light: #F5C668;
+  --sage: #7A9B76;
+  --sage-light: #A8C4A4;
+  --ink: #2C1A0E;
+  --ink-mid: #4A3424;
+  --ink-light: #7A6050;
+  --ink-ghost: rgba(44, 26, 14, 0.12);
+  --white: #FFFFFF;
+  --surface: #FFFCF8;
+  --surface-raised: #FFFFFF;
+  --red-soft: #E85D4A;
+  --green-soft: #5A9E6A;
+  --blue-soft: #4A7FB5;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --shadow-sm: 0 1px 4px rgba(44,26,14,0.08), 0 0 0 1px rgba(44,26,14,0.04);
+  --shadow-md: 0 4px 16px rgba(44,26,14,0.10), 0 1px 4px rgba(44,26,14,0.06);
+  --shadow-lg: 0 8px 32px rgba(44,26,14,0.12), 0 2px 8px rgba(44,26,14,0.08);
+  --shadow-xl: 0 16px 48px rgba(44,26,14,0.16), 0 4px 12px rgba(44,26,14,0.10);
+  --transition: 180ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+button {
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  border: none;
+  outline: none;
+  transition: all var(--transition);
+}
+
+input, textarea, select {
+  font-family: 'DM Sans', sans-serif;
+  outline: none;
+  transition: all var(--transition);
+}
+
+a { text-decoration: none; color: inherit; }
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--parchment); border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: var(--ink-light); }
+
+.caveat { font-family: 'Caveat', cursive; }
+.playfair { font-family: 'Playfair Display', serif; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.94); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.fade-in { animation: fadeIn 0.3s ease both; }
+.slide-in { animation: slideInLeft 0.3s ease both; }
+.scale-in { animation: scaleIn 0.25s ease both; }
+
+.delay-1 { animation-delay: 0.05s; }
+.delay-2 { animation-delay: 0.10s; }
+.delay-3 { animation-delay: 0.15s; }
+.delay-4 { animation-delay: 0.20s; }
+.delay-5 { animation-delay: 0.25s; }
